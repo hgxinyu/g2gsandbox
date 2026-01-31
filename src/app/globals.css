@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f1e9;
+  --paper-strong: #f0e7dc;
+  --ink: #12212a;
+  --muted: #5c6b74;
+  --accent: #f06449;
+  --accent-2: #2b8cd8;
+  --card: #fffaf4;
+  --ring: #e2b498;
+  --shadow: rgba(18, 33, 42, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(240, 231, 220, 0.8), transparent 55%),
+    radial-gradient(circle at 20% 60%, rgba(43, 140, 216, 0.12), transparent 50%),
+    linear-gradient(135deg, #f7f1e9 0%, #eef3fb 100%);
+  color: var(--ink);
+  font-family: var(--font-body), sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: rise 0.7s ease both;
+}
+
+.reveal-delay-1 {
+  animation-delay: 0.12s;
+}
+
+.reveal-delay-2 {
+  animation-delay: 0.2s;
+}
